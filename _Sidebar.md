@@ -1,5 +1,5 @@
 - [Home](https://github.com/Fierioziy/ParticleNativeAPI/wiki)
-- Getting started
+- [Getting started](https://github.com/Fierioziy/ParticleNativeAPI/wiki/Getting-started)
 - API
   - Connection wrappers
     - ServerConnection
