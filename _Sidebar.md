@@ -1,6 +1,6 @@
 - [Home](https://github.com/Fierioziy/ParticleNativeAPI/wiki)
 - [Getting started](https://github.com/Fierioziy/ParticleNativeAPI/wiki/Getting-started)
-- ### API
+- **API**
   - [Connection wrappers](https://github.com/Fierioziy/ParticleNativeAPI/wiki/Connection-wrappers)
     - [ServerConnection](https://github.com/Fierioziy/ParticleNativeAPI/wiki/ServerConnection)
     - [PlayerConnection](https://github.com/Fierioziy/ParticleNativeAPI/wiki/PlayerConnection)
@@ -16,5 +16,5 @@
       - Item particles
       - Colored and scaled particles
   - Constructing packets and sending them
-- ### Internal implementation
+- **Internal implementation**
   - TODO
