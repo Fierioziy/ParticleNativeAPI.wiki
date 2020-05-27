@@ -1,5 +1,7 @@
 ### What are they
-Connection wrappers provide a layer between version-dependent Java code and your code compatible with Spigot/Bukkit API.
+Connection wrappers provide a layer between version-dependent Java code and your code compatible with Spigot/Bukkit API. 
+
+They are used to send packets to player(s).
 
 ### Main connection wrapper
 The main connection wrapper is `ServerConnection`.
