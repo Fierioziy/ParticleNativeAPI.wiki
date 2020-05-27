@@ -1,9 +1,9 @@
 - [Home](https://github.com/Fierioziy/ParticleNativeAPI/wiki)
 - [Getting started](https://github.com/Fierioziy/ParticleNativeAPI/wiki/Getting-started)
 - API
-  - Connection wrappers
-    - ServerConnection
-    - PlayerConnection
+  - [Connection wrappers](https://github.com/Fierioziy/ParticleNativeAPI/wiki/Connection-wrappers)
+    - [ServerConnection](https://github.com/Fierioziy/ParticleNativeAPI/wiki/ServerConnection)
+    - [PlayerConnection](https://github.com/Fierioziy/ParticleNativeAPI/wiki/PlayerConnection)
   - Particles lists
     - Particles_1_8
     - Particles_1_13
