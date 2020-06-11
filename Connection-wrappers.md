@@ -3,6 +3,10 @@ Connection wrappers provide a layer between version-dependent Java code and your
 
 They are used to send packets to player(s).
 
+You can send ***any valid*** Minecraft Packet you pass to them, however we will be using them only to send particle packets. They accept `Object` parameter as a packet.
+
+**You will** get `ClassCastException` is provided object is not Minecraft Packet.
+
 ## Main connection wrapper
 The main connection wrapper is **`ServerConnection`**.
 
