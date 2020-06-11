@@ -1,20 +1,13 @@
 - [Home](https://github.com/Fierioziy/ParticleNativeAPI/wiki)
 - [Getting started](https://github.com/Fierioziy/ParticleNativeAPI/wiki/Getting-started)
+- Minimal usage example overview
 - **API**
   - [Connection wrappers](https://github.com/Fierioziy/ParticleNativeAPI/wiki/Connection-wrappers)
-    - [ServerConnection](https://github.com/Fierioziy/ParticleNativeAPI/wiki/ServerConnection)
-    - [PlayerConnection](https://github.com/Fierioziy/ParticleNativeAPI/wiki/PlayerConnection)
   - Particles lists
-    - Particles_1_8
-    - Particles_1_13
   - Particle types
-    - Basic particles
-    - Particles with features
-      - Colored particles
-      - Motion particles
-      - Block particles
-      - Item particles
-      - Colored and scaled particles
   - Constructing packets and sending them
 - **Internal implementation**
-  - TODO
+  - Connection wrappers
+  - Particles lists
+  - Particle types
+  - Particle registry
