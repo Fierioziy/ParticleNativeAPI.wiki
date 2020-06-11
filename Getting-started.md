@@ -1,4 +1,3 @@
-# How to use
 ### Include plugin jar as dependency in your Eclipse/IntelliJ project.
 Include it as a reference jar, **do not include plugin's classes into Your plugin**.
 
