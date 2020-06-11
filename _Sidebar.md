@@ -1,11 +1,11 @@
 - [Home](https://github.com/Fierioziy/ParticleNativeAPI/wiki)
 - [Getting started](https://github.com/Fierioziy/ParticleNativeAPI/wiki/Getting-started)
-- Minimal usage example overview
+- [Minimal usage example overview](https://github.com/Fierioziy/ParticleNativeAPI/wiki/Minimal-usage-example-overview)
 - **API**
-  - [Connection wrappers](https://github.com/Fierioziy/ParticleNativeAPI/wiki/Connection-wrappers)
   - Particles lists
   - Particle types
-  - Constructing packets and sending them
+  - [Connection wrappers](https://github.com/Fierioziy/ParticleNativeAPI/wiki/Connection-wrappers)
+  - Examples of particles spawning
 - **Internal implementation**
   - Connection wrappers
   - Particles lists
