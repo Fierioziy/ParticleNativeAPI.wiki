@@ -55,7 +55,7 @@ Let's break it down to single steps.
 - `Particles_1_8` is one of particles lists used to create packets representing selected particles created using this list.
 - `ServerConnection` is used to send such created packets to selected players.
 - In a `onCommand` method, there is handled `somecmd` command as an example. We capture `Player` associated with this command call.
-- Next, we want spawn `FLAME` particle under player's feet. To do so, we use player's location.
+- Next, we want to spawn `FLAME` particle under player's feet. To do so, we use player's location.
 - By using `Particles_1_8` from field, we select `FLAME` particle and create a particle packet using `packet` method passing particle location as a method parameter.
 - Notice, that it returns `Object` because it is real NMS particle packet returned and we can't reference it directly.
 - Finally, we send this packet using `ServerConnection` passing location, radius and a packet to send. All players within radius around location will see this particle.
