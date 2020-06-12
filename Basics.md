@@ -1,7 +1,7 @@
 ## General approach
 First, you should obtain a desired particles list which you will use to create particle packets. To send them, you should get `ServerConnection` to be able to send those packets.
 
-You can obtain them from `ParticleNativeAPI` anytime with simple getters.
+You can obtain them from `ParticleNativeAPI` anytime with simple getters (they just obtain them from plugin's field).
 
 Then, a general way of spawning particle(s) is made with two steps:
 - select particle type using particles list and use`packet` related methods to create packet
