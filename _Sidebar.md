@@ -2,6 +2,7 @@
 - [Getting started](https://github.com/Fierioziy/ParticleNativeAPI/wiki/Getting-started)
 - [Minimal usage example overview](https://github.com/Fierioziy/ParticleNativeAPI/wiki/Minimal-usage-example-overview)
 - **API**
+  - [Basics](https://github.com/Fierioziy/ParticleNativeAPI/wiki/Basics)
   - Particles lists
   - Particle types
   - [Connection wrappers](https://github.com/Fierioziy/ParticleNativeAPI/wiki/Connection-wrappers)
